@@ -505,7 +505,7 @@ body::before {
     <!-- TOPIC 1: Land Surface Temperature Analysis -->
     <div class="topic" id="lst">
         <div class="topic-text">
-            <div class="eyebrow">TELENGANA — [HYDERABAD DISTRICT]</div>
+            <div class="eyebrow">HYDERABAD DISTRICT,TELENGANA</div>
             <h2>Land Surface Temperature Analysis</h2>
             <p>
                 This multi-temporal spatial analysis traces how surface thermal dynamics have evolved across a changing landscape over a 15-year period from 2009 to 2024. Maps like these do crucial heavy lifting in urban studies and environmental monitoring—they make the invisible impact of land-use changes immediately visible, showing exactly how landscape transformations dictate local surface temperatures over time.<br>
@@ -526,7 +526,7 @@ body::before {
     <!-- TOPIC 2: Urban Thermal Field Variance Index -->
     <div class="topic reverse" id="utfvi">
         <div class="topic-text">
-            <div class="eyebrow">TELENGANA — [HYDERABAD DISTRICT]</div>
+            <div class="eyebrow">HYDERABAD DISTRICT,TELENGANA</div>
             <h2>Urban Thermal Field Variance Index</h2>
             <p>
                 This series of maps provides a multi-temporal spatial analysis of the Urban Thermal Field Variance Index (UTFVI) across Hyderabad for the years 2009, 2014, 2019, and 2024. By categorizing thermal comfort and surface temperature variation into five distinct zones—ranging from "Excellent" and "Good" (green) to "Moderate" (yellow), "Bad" (orange), and "Worst" (red)—the maps map the evolving intensity and geographical spread of the Surface Urban Heat Island (SUHI) effect over a 15-year period.
@@ -548,7 +548,7 @@ body::before {
     <!-- TOPIC 3: Ecological Comfort/Discomfort Zonation -->
     <div class="topic" id="zonation">
         <div class="topic-text">
-            <div class="eyebrow">TELENGANA — [HYDERABAD DISTRICT]</div>
+            <div class="eyebrow">HYDERABAD DISTRICT,TELENGANA </div>
             <h2>Ecological Comfort / Discomfort Zonation</h2>
             <p>
                This layout illustrates a multi-temporal spatial mapping of the Ecological Comfort/Discomfort Zone within the study area across four benchmark years: 2009, 2014, 2019, and 2024. By isolating areas designated as the "Comfortness Zone" (highlighted in light blue), these maps delineate the spatial extent and temporal continuity of microclimatically favorable zones over a 15-year period..
@@ -580,7 +580,7 @@ body::before {
     <!-- TOPIC 4: Forest Fragmentation and Change Detection -->
     <div class="topic" id="forest-change">
         <div class="topic-text">
-            <div class="eyebrow">MADHYA PRADESH — [RAISEN DISTRICT]</div>
+            <div class="eyebrow">RAISEN DISTRICT,MADHYA PRADESH [</div>
             <h2>Forest Fragmentation & Change Detection</h2>
             <p>
                 This series of maps depicts a spatiotemporal change detection analysis of forest cover dynamics across four distinct time intervals: 1995–2005, 2005–2015, 2015–2025, and an overall 30-year assessment from 1995–2025. By categorizing surface modifications into Degeneration (red), Regeneration (green), and Unchanged (cream) zones, the layout tracks the spatial progression of forest loss, gain, and structural continuity across the region.
@@ -621,27 +621,38 @@ body::before {
     </div>
 
     <!-- TOPIC 6: Spatial Autocorrelation -->
-    <div class="topic" id="autocorrelation">
+    <div class="topic" id="autocorrelation" style="flex-direction:column; align-items:stretch; gap:24px;">
         <div class="topic-text">
-            <div class="eyebrow">Study Area — [Area Name]</div>
+            <div class="eyebrow"> GREATER HYDERABAD MUNICIPAL CORPORATION,TELENGANA</div>
             <h2>Spatial Autocorrelation</h2>
-            <p>
-                Global and local Moran's I were used to test whether [variable, e.g.
-                LST / population density] is spatially clustered, dispersed, or random,
-                and to identify hot spots and cold spots (LISA) across the study area.
-            </p>
-            <p>Replace this paragraph with your own methodology and key findings.</p>
+            <p>Local Moran’s I (LISA) shows where high or low values group together, and where a location differs sharply from its neighbours.</p>
         </div>
-        <div class="map-frame">
-            <span class="corner-l"></span><span class="corner-r"></span>
-            <!-- Replace src below with your actual LISA/hotspot map image -->
-            <img src="https://placehold.co/640x480/12162f/f472b6?text=LISA+Map" alt="Spatial autocorrelation LISA map">
-        </div>
-    </div>
-    <div class="map-caption" style="max-width:1020px;margin:8px auto 0;">
-        <span class="tag">Moran's I / LISA</span><span>[Variable analyzed]</span>
-    </div>
 
+        <div style="display:flex; flex-wrap:wrap; gap:20px;">
+            <figure class="map-frame" style="margin:0;">
+                <span class="corner-l"></span><span class="corner-r"></span>
+                <img src="https://github.com/saraswatichatterjee/Spatial_analysis/blob/main/LISA/LISA.png?raw=true" alt="LISA cluster map, 1995" style="aspect-ratio:auto;">
+                <figcaption class="map-caption"><span class="tag">(a) LISA</span><span>1995</span></figcaption>
+            </figure>
+            <figure class="map-frame" style="margin:0;">
+                <span class="corner-l"></span><span class="corner-r"></span>
+                <img src="https://github.com/saraswatichatterjee/Spatial_analysis/blob/main/LISA/LISA_2005.png?raw=true" alt="LISA cluster map, 1995 to 2005" style="aspect-ratio:auto;">
+                <figcaption class="map-caption"><span class="tag">(b) LISA</span><span>1995–2005</span></figcaption>
+            </figure>
+        </div>
+
+        <div class="topic-text">
+            <p><strong> This analysis rests on Tobler's First Law of Geography: everything is related, but nearer things are more related than distant ones. Local Moran's I (Anselin, 1995) tests where this holds, by comparing each location with its neighbours and checking whether the similarity or difference is greater than expected by chance.
+
+High-High and Low-Low clusters indicate positive spatial autocorrelation. Similar conditions group together, often because neighbouring places share the same land use, physical setting or development history. In 1995, the north-central High-High cluster and the western and south-western Low-Low groups suggest such locally shared conditions.
+
+High-Low and Low-High outliers indicate negative spatial autocorrelation. A location behaves unlike its surroundings, which points to a factor acting at a very local scale. The High-Low patches in 1995–2005 may therefore reflect site-specific change, such as a single development or land conversion, rather than a gradual process spreading across neighbourhoods.<br>
+
+The large non-significant area shows that no strong local association was detected there. It doesn't mean that nothing changed.
+
+Together, the maps illustrate spatial heterogeneity: spatial relationships vary from place to place, so a single city-wide statistic can hide important local patterns. The causes suggested here are hypotheses, to be tested against land use and field data.</p>
+        </div>
+    </div>
 </div>
 
 </body>
